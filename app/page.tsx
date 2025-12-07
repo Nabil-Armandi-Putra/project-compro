@@ -41,8 +41,8 @@ export default function Home() {
               
               {/* Navigation Links - Center */}
               <div className="hidden md:flex items-center space-x-10">
-                <Link href="#pendaftaran" className="text-white hover:text-tinkerbell-cta transition font-medium text-base">
-                  Pendaftaran
+                <Link href="/tentang-kami" className="text-white hover:text-tinkerbell-cta transition font-medium text-base">
+                  Tentang Kami
                 </Link>
                 <Link href="/timeline" className="text-white hover:text-tinkerbell-cta transition font-medium text-base">
                   Timeline
@@ -82,12 +82,13 @@ export default function Home() {
                 >
                   DAFTAR SEKARANG
                 </Link>
-                <Link
-                  href="#"
+                <a
+                  href="/assets/file/Petunjuk%20Teknis%20Duta%20Pelajar%20Remaja%20Indonesia%20Tahun%202026%20Edisi%202.pdf"
+                  download="Petunjuk Teknis Duta Pelajar Remaja Indonesia Tahun 2026 Edisi 2.pdf"
                   className="px-8 py-4 bg-white/20 text-white text-lg font-semibold hover:bg-white/30 transition border-2 border-white/50"
                 >
                   UNDUH PETUNJUK TEKNIS (PDF)
-                </Link>
+                </a>
               </div>
             </div>
           </div>
@@ -399,12 +400,13 @@ export default function Home() {
               >
                 DAFTAR SEKARANG
               </Link>
-              <Link
-                href="#"
+              <a
+                href="/assets/file/Petunjuk%20Teknis%20Duta%20Pelajar%20Remaja%20Indonesia%20Tahun%202026%20Edisi%202.pdf"
+                download="Petunjuk Teknis Duta Pelajar Remaja Indonesia Tahun 2026 Edisi 2.pdf"
                 className="px-8 py-4 bg-white text-tinkerbell-text text-lg font-semibold hover:bg-gray-50 transition border-2 border-tinkerbell-cta"
               >
                 UNDUH PETUNJUK TEKNIS LENGKAP
-              </Link>
+              </a>
             </div>
           </div>
         </div>
@@ -425,10 +427,10 @@ export default function Home() {
             <div>
               <h4 className="text-lg font-semibold text-white mb-4">Tautan Cepat</h4>
               <ul className="space-y-2 text-white/80">
-                <li><Link href="#pendaftaran" className="hover:text-tinkerbell-cta transition">Pendaftaran</Link></li>
-                <li><Link href="#timeline" className="hover:text-tinkerbell-cta transition">Timeline</Link></li>
+                <li><Link href="/tentang-kami" className="hover:text-tinkerbell-cta transition">Tentang Kami</Link></li>
+                <li><Link href="/timeline" className="hover:text-tinkerbell-cta transition">Timeline</Link></li>
                 <li><Link href="/fasilitas" className="hover:text-tinkerbell-cta transition">Fasilitas</Link></li>
-                <li><Link href="#agenda" className="hover:text-tinkerbell-cta transition">Agenda</Link></li>
+                <li><Link href="/agenda" className="hover:text-tinkerbell-cta transition">Agenda</Link></li>
               </ul>
             </div>
             <div>
